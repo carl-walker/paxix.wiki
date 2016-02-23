@@ -14,3 +14,4 @@ Here are the list of proposed changes to the language. Ordered roughly by subjec
 ## General Syntax
 1. For loops
 2. Types
+3. Remove IO statements from language
