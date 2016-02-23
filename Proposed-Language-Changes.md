@@ -15,3 +15,4 @@ Here are the list of proposed changes to the language. Ordered roughly by subjec
 1. For loops
 2. Types
 3. Remove IO statements from language
+4. Close all block constructs the same way (e.g. `end` instead of `endproc`, `endwhile`, etc.)
